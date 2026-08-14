@@ -1,0 +1,42 @@
+# Web框架和服务器
+fastapi>=0.68.0
+uvicorn>=0.15.0
+starlette>=0.14.0
+gunicorn
+
+# 数据验证
+pydantic>=1.8.0
+
+# 数据库和存储
+pymysql>=1.0.0
+pymilvus>=2.0.0
+minio>=7.0.0
+
+# 机器学习和AI (使用本地CLIP-main目录中的CLIP实现)
+torch>=1.9.0
+torchvision>=0.10.0
+timm>=0.4.12
+towhee>=0.6.0
+jieba>=0.42.1
+
+# CLIP相关依赖 (来自CLIP-main/requirements.txt)
+ftfy>=6.0.0
+packaging>=21.0
+regex>=2021.0.0
+tqdm>=4.62.0
+
+# 图像处理
+Pillow>=8.3.0
+opencv-python>=4.5.0
+
+# 网络和异步
+requests>=2.25.0
+aiohttp>=3.7.0
+aiofiles>=0.7.0
+
+# 工具库
+diskcache>=5.2.0
+
+# 其他依赖
+asyncio>=3.4.0
+concurrent-log-handler>=0.9.0

@@ -1,0 +1,75 @@
+# ===== Python 字节码 / 缓存 =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ===== 打包 / 构建产物 =====
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===== 虚拟环境 =====
+.venv/
+venv/
+env/
+ENV/
+
+# ===== 依赖锁定（可选保留，按需取消注释） =====
+# Pipfile.lock
+
+# ===== 日志 =====
+src/logs/
+*.log
+logs/
+
+# ===== 临时文件 / 运行时缓存 =====
+src/tmp/
+tmp/
+.cache/
+diskcache/
+*.cache
+
+# ===== 上传 / 加载图片目录（运行时数据） =====
+data/
+volumes/
+
+# ===== 模型权重 / 大文件（如有） =====
+src/models/*.bin
+src/models/*.pt
+src/models/*.pth
+src/models/*.onnx
+src/clip/*.pt
+*.ckpt
+*.h5
+
+# ===== 数据集 / 图片资源 =====
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.webp
+
+# ===== 编辑器 / IDE =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+
+# ===== 环境变量 / 密钥 =====
+.env
+*.local
+config.local.py
+
+# ===== 测试 / 覆盖率 =====
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/

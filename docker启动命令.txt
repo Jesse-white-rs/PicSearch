@@ -1,0 +1,10 @@
+docker run -d \
+  --name img-search-webserver \
+  --network app_net \
+  -v /data/dev-code/PicSearch/src:/app/src \
+  -v /data/dev-code/PicSearch/data:/data \
+  -p 5000:8000 \
+  --restart always \
+  milvusbootcamp/img-search-server:2.2.10 \
+  bash -c "pip install --no-cache-dir -r /app/src/requirements.txt && \
+  gunicorn -w 6 -k uvicorn.workers.UvicornWorker --threads 2 --bind 0.0.0.0:8000 main:app"
